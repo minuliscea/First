@@ -1,0 +1,25 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: Sales person
+    type: string
+    nullable: true
+    metadata:
+      description: Name of the sales representative responsible for sales activities.
+      mappings: []
+      tags: []
+  - name: Team
+    type: string
+    nullable: true
+    metadata:
+      description: Name of the team to which the sales representative belongs.
+      mappings: []
+      tags: []
+  - name: Picture
+    type: string
+    nullable: true
+    metadata:
+      description: Profile image or photo of the sales representative.
+      mappings: []
+      tags: []

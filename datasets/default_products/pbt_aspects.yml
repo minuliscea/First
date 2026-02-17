@@ -1,0 +1,25 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: Product
+    type: string
+    nullable: true
+    metadata:
+      description: Name of the product being offered for sale.
+      mappings: []
+      tags: []
+  - name: Category
+    type: string
+    nullable: true
+    metadata:
+      description: Type or group the product belongs to.
+      mappings: []
+      tags: []
+  - name: Cost per box
+    type: decimal(4,2)
+    nullable: true
+    metadata:
+      description: Selling price for one box of the product.
+      mappings: []
+      tags: []

@@ -1,0 +1,46 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: Sales Person
+    type: string
+    nullable: true
+    metadata:
+      description: Name of the individual responsible for the sale.
+      mappings: []
+      tags: []
+  - name: Geography
+    type: string
+    nullable: true
+    metadata:
+      description: Region or location where the sale was made.
+      mappings: []
+      tags: []
+  - name: Product
+    type: string
+    nullable: true
+    metadata:
+      description: Name of the product sold.
+      mappings: []
+      tags: []
+  - name: Date
+    type: date
+    nullable: true
+    metadata:
+      description: Date when the sale occurred.
+      mappings: []
+      tags: []
+  - name: Amount
+    type: double
+    nullable: true
+    metadata:
+      description: Total revenue generated from the sale.
+      mappings: []
+      tags: []
+  - name: Boxes
+    type: long
+    nullable: true
+    metadata:
+      description: Total number of boxes sold for the product on a given date.
+      mappings: []
+      tags: []

@@ -1,0 +1,154 @@
+name: Project1
+description: ''
+version: 0.0.1
+author: minuliscea@gmail.com
+language: python
+buildSystem: ''
+buildSystemDetails:
+  artefactID: project1
+  parentArtefactID: minulisceagmailcomteam
+  buildSystem: wheel
+  author: null
+  createdAt: '2026-02-17 17:43:23'
+pipelines:
+  pipelines/PricingSummary:
+    name: PricingSummary
+    description: PricingSummary
+    author: minuliscea@gmail.com
+    mode: batch
+    artefactID: ''
+    language: python
+    createdAt: '2026-02-17 17:43:23'
+    datasets:
+      inputs: []
+      outputs: []
+    subgraphs: []
+    dependencies: {}
+  pipelines/sales:
+    name: sales
+    description: ''
+    author: minuliscea@gmail.com
+    mode: batch
+    artefactID: ''
+    language: python
+    createdAt: '2026-02-17 19:05:34'
+    datasets:
+      inputs:
+      - datasets/default_geo
+      - datasets/default_products
+      - datasets/default_sales
+      - datasets/default_sales_person
+      outputs: []
+    subgraphs: []
+    dependencies: {}
+datasets:
+  datasets/default_sales:
+    name: default_sales
+    description: ''
+    author: minuliscea@gmail.com
+    createdAt: '2026-02-17 19:06:26'
+    mode: batch
+    physicalDatasets:
+      Fabric1:
+        fabricId: 36708
+        datasetType: Database
+        description: ''
+        author: minuliscea@gmail.com
+        createdAt: '2026-02-17 19:06:26'
+  datasets/default_geo:
+    name: default_geo
+    description: ''
+    author: minuliscea@gmail.com
+    createdAt: '2026-02-17 19:09:51'
+    mode: batch
+    physicalDatasets:
+      Fabric1:
+        fabricId: 36708
+        datasetType: Database
+        description: ''
+        author: minuliscea@gmail.com
+        createdAt: '2026-02-17 19:09:51'
+  datasets/default_products:
+    name: default_products
+    description: ''
+    author: minuliscea@gmail.com
+    createdAt: '2026-02-17 19:09:57'
+    mode: batch
+    physicalDatasets:
+      Fabric1:
+        fabricId: 36708
+        datasetType: Database
+        description: ''
+        author: minuliscea@gmail.com
+        createdAt: '2026-02-17 19:09:57'
+  datasets/default_sales_person:
+    name: default_sales_person
+    description: ''
+    author: minuliscea@gmail.com
+    createdAt: '2026-02-17 19:10:03'
+    mode: batch
+    physicalDatasets:
+      Fabric1:
+        fabricId: 36708
+        datasetType: Database
+        description: ''
+        author: minuliscea@gmail.com
+        createdAt: '2026-02-17 19:10:03'
+templates: {}
+jobs: {}
+gemContainer:
+  languageVersion: '3.10'
+  gemLibsVersion: 1.3.4.0
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2026-02-17 17:43:23'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels: {}
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros: {}
+sqlSeeds: {}
+sqlSources: {}
+sqlUnreferencedSources: {}
+sqlPipeline: null
+dependencies:
+- modifiedAt: '2026-02-17T17:43:23.510295Z'
+  name: plibMaven
+  version: 9.0.0
+  id: '379717008'
+  createdAt: '2026-02-17T17:43:23.510295Z'
+  type: plibMaven
+- modifiedAt: '2026-02-17T17:43:23.510295Z'
+  name: plibPypi
+  version: 2.1.10
+  id: '1488607047'
+  createdAt: '2026-02-17T17:43:23.510295Z'
+  type: plibPypi
+projectDependencies:
+  '12655':
+    projectUID: 12655
+    projectName: ProphecyWarehousePython
+    repositoryPath: gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12655.git&subPath=
+    version: 0.0.10
+    isDefault: true
+    author: null
+    createdAt: '2026-02-17 17:36:10'
+  '12654':
+    projectUID: 12654
+    projectName: ProphecySparkBasicsPython
+    repositoryPath: gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=
+    version: 0.2.55
+    isDefault: true
+    author: null
+    createdAt: '2026-02-17 17:36:10'
+flags:
+  shouldAddDefaultDependenciesIfAbsent: true
+pipelineConfigurations: {}
+projectConfigurations: {}

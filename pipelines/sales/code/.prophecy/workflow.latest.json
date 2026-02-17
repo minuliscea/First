@@ -1,0 +1,739 @@
+{
+  "metainfo" : {
+    "migrationVersions" : {
+      "gemBuilderVersion" : "v1",
+      "unitTestNullDataMigrated" : true
+    },
+    "functions" : { },
+    "codeGenConfiguration" : {
+      "editableConfig" : true,
+      "plibVersion" : {
+        "mavenVersion" : "9.0.0",
+        "pyPiVersion" : "2.1.10"
+      },
+      "sparkConfigJinjaEnabled" : true,
+      "workflowMode" : "batch"
+    },
+    "id" : "1",
+    "uri" : "pipelines/sales",
+    "sourceSuggestions" : [ {
+      "sourceLabel" : "default_geo_1",
+      "sourceDatasetId" : "datasets/default_geo",
+      "canJoinWith" : [ {
+        "processLabel" : "default_sales",
+        "processId" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
+        "joinColumns" : [ "Geography" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Geography" ],
+          "conditions" : [ {
+            "alias" : "default_geo_1",
+            "expression" : "(default_sales.Geography = default_geo_1.Geo)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "Region",
+            "expression" : "default_geo_1.Region"
+          }, {
+            "alias" : "Boxes",
+            "expression" : "default_sales.Boxes"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_sales.Product"
+          }, {
+            "alias" : "Geography",
+            "expression" : "default_sales.Geography"
+          }, {
+            "alias" : "Sales Person",
+            "expression" : "default_sales.`Sales Person`"
+          }, {
+            "alias" : "Amount",
+            "expression" : "default_sales.Amount"
+          }, {
+            "alias" : "Date",
+            "expression" : "default_sales.Date"
+          } ],
+          "headAlias" : "datasets/default_geo"
+        }
+      } ]
+    }, {
+      "sourceLabel" : "default_products_1",
+      "sourceDatasetId" : "datasets/default_products",
+      "canJoinWith" : [ {
+        "processLabel" : "default_sales",
+        "processId" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
+        "joinColumns" : [ "Product" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Product" ],
+          "conditions" : [ {
+            "alias" : "default_products_1",
+            "expression" : "(default_sales.Product = default_products_1.Product)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "Category",
+            "expression" : "default_products_1.Category"
+          }, {
+            "alias" : "Cost per box",
+            "expression" : "default_products_1.`Cost per box`"
+          }, {
+            "alias" : "Boxes",
+            "expression" : "default_sales.Boxes"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_sales.Product"
+          }, {
+            "alias" : "Geography",
+            "expression" : "default_sales.Geography"
+          }, {
+            "alias" : "Sales Person",
+            "expression" : "default_sales.`Sales Person`"
+          }, {
+            "alias" : "Amount",
+            "expression" : "default_sales.Amount"
+          }, {
+            "alias" : "Date",
+            "expression" : "default_sales.Date"
+          } ],
+          "headAlias" : "datasets/default_products"
+        }
+      } ]
+    }, {
+      "sourceLabel" : "default_sales_person_1",
+      "sourceDatasetId" : "datasets/default_sales_person",
+      "canJoinWith" : [ {
+        "processLabel" : "default_sales",
+        "processId" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
+        "joinColumns" : [ "Sales Person" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Sales Person" ],
+          "conditions" : [ {
+            "alias" : "default_sales_person_1",
+            "expression" : "(default_sales.`Sales Person` = default_sales_person_1.`Sales person`)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "Team",
+            "expression" : "default_sales_person_1.Team"
+          }, {
+            "alias" : "Picture",
+            "expression" : "default_sales_person_1.Picture"
+          }, {
+            "alias" : "Boxes",
+            "expression" : "default_sales.Boxes"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_sales.Product"
+          }, {
+            "alias" : "Geography",
+            "expression" : "default_sales.Geography"
+          }, {
+            "alias" : "Sales Person",
+            "expression" : "default_sales.`Sales Person`"
+          }, {
+            "alias" : "Amount",
+            "expression" : "default_sales.Amount"
+          }, {
+            "alias" : "Date",
+            "expression" : "default_sales.Date"
+          } ],
+          "headAlias" : "datasets/default_sales_person"
+        }
+      } ]
+    }, {
+      "sourceLabel" : "default_sales_1",
+      "sourceDatasetId" : "datasets/default_sales",
+      "canJoinWith" : [ {
+        "processLabel" : "default_products",
+        "processId" : "k_ARxaY5hO_QHSMRLctKI$$P1JFDB9ygwj24OyAmzCND",
+        "joinColumns" : [ "Product" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Product" ],
+          "conditions" : [ {
+            "alias" : "default_sales_1",
+            "expression" : "(default_products.Product = default_sales_1.Product)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "Sales Person",
+            "expression" : "default_sales_1.`Sales Person`"
+          }, {
+            "alias" : "Geography",
+            "expression" : "default_sales_1.Geography"
+          }, {
+            "alias" : "Date",
+            "expression" : "default_sales_1.Date"
+          }, {
+            "alias" : "Amount",
+            "expression" : "default_sales_1.Amount"
+          }, {
+            "alias" : "Boxes",
+            "expression" : "default_sales_1.Boxes"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_products.Product"
+          }, {
+            "alias" : "Category",
+            "expression" : "default_products.Category"
+          }, {
+            "alias" : "Cost per box",
+            "expression" : "default_products.`Cost per box`"
+          } ],
+          "headAlias" : "datasets/default_sales"
+        }
+      }, {
+        "processLabel" : "default_geo",
+        "processId" : "IT2YYE1--bysEZIDOYJS4$$Xpg13A9SVD3ucBXP4Yh39",
+        "joinColumns" : [ "Geo" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Geo" ],
+          "conditions" : [ {
+            "alias" : "default_sales_1",
+            "expression" : "(default_geo.Geo = default_sales_1.Geography)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "Sales Person",
+            "expression" : "default_sales_1.`Sales Person`"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_sales_1.Product"
+          }, {
+            "alias" : "Date",
+            "expression" : "default_sales_1.Date"
+          }, {
+            "alias" : "Amount",
+            "expression" : "default_sales_1.Amount"
+          }, {
+            "alias" : "Boxes",
+            "expression" : "default_sales_1.Boxes"
+          }, {
+            "alias" : "Geo",
+            "expression" : "default_geo.Geo"
+          }, {
+            "alias" : "Region",
+            "expression" : "default_geo.Region"
+          } ],
+          "headAlias" : "datasets/default_sales"
+        }
+      } ]
+    } ],
+    "pipelineSettingsInfo" : {
+      "applicationName" : "sales",
+      "hasApplication" : true,
+      "isFunctionsPackageDirDefined" : true,
+      "isNullValuesInUnitTestsEnabled" : true,
+      "sparkConfigOptions" : {
+        "disableSparkCreationTimeConfigGeneration" : true
+      }
+    },
+    "language" : "python",
+    "fabricId" : "36708",
+    "frontEndLanguage" : "sql",
+    "mode" : "batch",
+    "udfs" : {
+      "language" : "python",
+      "udfs" : [ ],
+      "functionPackageName" : "minulisceagmailcomteam.project1.functions",
+      "sharedFunctionPackageNames" : [ "prophecy.spark_basic.functions", "prophecy.warehouse.functions" ]
+    },
+    "udafs" : {
+      "language" : "python",
+      "code" : ""
+    },
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "oldCommon" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "fabrics" : { },
+      "instances" : { },
+      "selected" : "default",
+      "nonEditable" : [ ],
+      "isSubscribedPipelineWithPipelineConfigs" : false
+    },
+    "sparkConf" : [ {
+      "name" : "spark.default.parallelism",
+      "value" : "4"
+    }, {
+      "name" : "spark.sql.legacy.allowUntypedScalaUDF",
+      "value" : "true"
+    } ],
+    "hadoopConf" : [ ],
+    "codeMode" : "sparse",
+    "buildSystem" : "maven",
+    "externalDependencies" : [ ],
+    "dependentProjectExternalDependencies" : [ {
+      "projectUID" : "12654",
+      "projectName" : "ProphecySparkBasicsPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12655",
+      "projectName" : "ProphecyWarehousePython",
+      "externalDependencies" : [ ]
+    } ],
+    "isImported" : false,
+    "interimMode" : "Full",
+    "interimModeEnabled" : true,
+    "visualCodeInterimMode" : "Disabled",
+    "recordsLimit" : {
+      "enabled" : false,
+      "value" : 1000
+    },
+    "topLevelPackage" : "sales",
+    "configTopLevelPackage" : "sales",
+    "configurationVersion" : "v2"
+  },
+  "connections" : [ {
+    "id" : "wr48500LqftNKHyaNN6jZ",
+    "source" : "Ql0ujf600lyfZpbcYIPni$$1A8t6hKMgEmqblTIfdxCc",
+    "sourcePort" : "D1EDwf_uBav6s3hj7LqXf$$rUSQShjb708glU0-aA5p0",
+    "target" : "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB",
+    "targetPort" : "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6"
+  }, {
+    "id" : "dBBLReK350g5o1qQUnzsT$$gDVRxVhyleMTgYXrxSAYU",
+    "source" : "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB",
+    "sourcePort" : "FTQOMhMpwkG8zVo1DHnEG$$odvXIVwNBNzjZNID_UN21",
+    "target" : "TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa",
+    "targetPort" : "BQm4aQy4ZrVYcQ4y5mk_R$$ZcuReNMIcosfeWopldm6V"
+  }, {
+    "id" : "P4jADDIArGTX05dlTmzpe$$l9CORwREltZepC3foLWu0",
+    "source" : "TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa",
+    "sourcePort" : "HxZ31aGit-KVazFlfqXTV$$Bz6jL2Ar1Xgo03j9an02J",
+    "target" : "MHhOVIz8_Cmn9iyAV_4Yp$$FI7CS_HNlFRm1TUdNG_dB",
+    "targetPort" : "rNASceX0X4JT4k-6TUzYe$$Wzer1gjR_PuDIr5nbdIo_"
+  }, {
+    "id" : "lY_ROWtxjF7xUvWij3As5$$XWy0IcXH7IOYrhSzheFAF",
+    "source" : "MHhOVIz8_Cmn9iyAV_4Yp$$FI7CS_HNlFRm1TUdNG_dB",
+    "sourcePort" : "ZP95NHQMDYhQ-SRTbLHBj$$TKUkxK18cUZSLRCEKvC1k",
+    "target" : "PZpPS2eB3jRMUsIeNG-Sy$$78-MlE7Z0U_R55LEWpHpD",
+    "targetPort" : "LrxH6MUUNCSBg1VL7FmeY$$RKX0SQBIb67-4uvik699v"
+  } ],
+  "processes" : {
+    "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB" : {
+      "id" : "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "cleanup",
+        "slug" : "cleanup",
+        "x" : -840,
+        "y" : -600,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "Sales person",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the sales representative responsible for sales activities.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Team",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the team to which the sales representative belongs.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Picture",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Profile image or photo of the sales representative.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "FTQOMhMpwkG8zVo1DHnEG$$odvXIVwNBNzjZNID_UN21",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "importLanguage" : "${$.workflow.metainfo.frontEndLanguage}",
+        "expressions" : [ ],
+        "importString" : "",
+        "activeTab" : "expressions",
+        "columnsSelector" : [ ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Reformat",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "IT2YYE1--bysEZIDOYJS4$$Xpg13A9SVD3ucBXP4Yh39" : {
+      "id" : "IT2YYE1--bysEZIDOYJS4$$Xpg13A9SVD3ucBXP4Yh39",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "default_geo",
+        "slug" : "default_geo",
+        "x" : -1040,
+        "y" : -240,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "8xJYXAliEfjbsGkySUl8X$$6rvZ4MuAzpj3-kLYASmos",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/default_geo"
+      }
+    },
+    "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj" : {
+      "id" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "default_sales",
+        "slug" : "default_sales",
+        "x" : -1040,
+        "y" : -400,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "mLZdBvcG970CYVgPVU4Ad$$0swEARodPLBLF3vn6Etmd",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/default_sales"
+      }
+    },
+    "MHhOVIz8_Cmn9iyAV_4Yp$$FI7CS_HNlFRm1TUdNG_dB" : {
+      "id" : "MHhOVIz8_Cmn9iyAV_4Yp$$FI7CS_HNlFRm1TUdNG_dB",
+      "component" : "OrderBy",
+      "metadata" : {
+        "label" : "byDate",
+        "slug" : "byDate",
+        "x" : -520,
+        "y" : -600,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "rNASceX0X4JT4k-6TUzYe$$Wzer1gjR_PuDIr5nbdIo_",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ {
+          "id" : "ZP95NHQMDYhQ-SRTbLHBj$$TKUkxK18cUZSLRCEKvC1k",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "orders" : [ ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/OrderBy",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "PZpPS2eB3jRMUsIeNG-Sy$$78-MlE7Z0U_R55LEWpHpD" : {
+      "id" : "PZpPS2eB3jRMUsIeNG-Sy$$78-MlE7Z0U_R55LEWpHpD",
+      "component" : "Target",
+      "metadata" : {
+        "label" : "report",
+        "slug" : "report",
+        "x" : -340,
+        "y" : -600,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "LrxH6MUUNCSBg1VL7FmeY$$RKX0SQBIb67-4uvik699v",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : { }
+    },
+    "TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa" : {
+      "id" : "TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa",
+      "component" : "Aggregate",
+      "metadata" : {
+        "label" : "sumAmount",
+        "slug" : "sumAmount",
+        "x" : -680,
+        "y" : -600,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "BQm4aQy4ZrVYcQ4y5mk_R$$ZcuReNMIcosfeWopldm6V",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "Sales person",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the sales representative responsible for sales activities.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Team",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the team to which the sales representative belongs.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Picture",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Profile image or photo of the sales representative.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "HxZ31aGit-KVazFlfqXTV$$Bz6jL2Ar1Xgo03j9an02J",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "importLanguage" : "${$.workflow.metainfo.frontEndLanguage}",
+        "allIns" : false,
+        "doPivot" : false,
+        "aggregate" : [ {
+          "target" : "TotalAmount",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "sum ( Amount)"
+          },
+          "description" : "",
+          "_row_id" : "AkTYwvfyP3"
+        } ],
+        "allowSelection" : true,
+        "pivotColumn" : null,
+        "pivotValues" : [ ],
+        "importString" : "",
+        "activeTab" : "aggregate",
+        "columnsSelector" : [ ],
+        "groupBy" : [ ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Aggregate",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "Ql0ujf600lyfZpbcYIPni$$1A8t6hKMgEmqblTIfdxCc" : {
+      "id" : "Ql0ujf600lyfZpbcYIPni$$1A8t6hKMgEmqblTIfdxCc",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "default_sales_person",
+        "slug" : "default_sales_person",
+        "x" : -1040,
+        "y" : -600,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "D1EDwf_uBav6s3hj7LqXf$$rUSQShjb708glU0-aA5p0",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/default_sales_person"
+      }
+    },
+    "k_ARxaY5hO_QHSMRLctKI$$P1JFDB9ygwj24OyAmzCND" : {
+      "id" : "k_ARxaY5hO_QHSMRLctKI$$P1JFDB9ygwj24OyAmzCND",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "default_products",
+        "slug" : "default_products",
+        "x" : -1040,
+        "y" : -60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "tC2yUY87gDTCou1LRGcWO$$ExMQD_BnXvvuUof4-9nnK",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/default_products"
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ ],
+    "outputs" : [ ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  },
+  "diagnostics" : [ {
+    "property" : "$.workflow.processes.TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 1,
+    "message" : "Error occurred while doing Schema Analysis: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `Amount` cannot be resolved. Did you mean one of the following? [`Team`, `Picture`, `Sales person`].;\n'Aggregate [sum('Amount) AS TotalAmount#1520]\n+- LogicalRDD [Sales person#1513, Team#1514, Picture#1515], false\n",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.MHhOVIz8_Cmn9iyAV_4Yp$$FI7CS_HNlFRm1TUdNG_dB",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "One of the upstream gems is broken. Please, fix it first.",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.MHhOVIz8_Cmn9iyAV_4Yp$$FI7CS_HNlFRm1TUdNG_dB.properties.orders",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "At least one order rule has to be specified",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.PZpPS2eB3jRMUsIeNG-Sy$$78-MlE7Z0U_R55LEWpHpD",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "One of the upstream gems is broken. Please, fix it first.",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.PZpPS2eB3jRMUsIeNG-Sy$$78-MlE7Z0U_R55LEWpHpD.properties.datasetId",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "dataset id missing",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  } ]
+}

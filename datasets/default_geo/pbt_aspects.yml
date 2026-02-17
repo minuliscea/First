@@ -1,0 +1,19 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: Geo
+    type: string
+    nullable: true
+    metadata:
+      description: Geographical area code or name used to categorize locations.
+      mappings: []
+      tags: []
+  - name: Region
+    type: string
+    nullable: true
+    metadata:
+      description: Broader region or territory that the geographical area belongs
+        to.
+      mappings: []
+      tags: []
