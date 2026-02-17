@@ -7,11 +7,12 @@ from prophecy.utils import *
 from sales.graph import *
 
 def pipeline(spark: SparkSession) -> None:
-    df_default_sales_person = default_sales_person(spark)
-    df_cleanup = cleanup(spark, df_default_sales_person)
-    df_default_geo = default_geo(spark)
     df_default_sales = default_sales(spark)
-    df_byDate = byDate(spark)
+    df_cleanup = cleanup(spark, df_default_sales)
+    df_default_geo = default_geo(spark)
+    df_sumAmount = sumAmount(spark, df_cleanup)
+    df_byDate = byDate(spark, df_sumAmount)
+    df_default_sales_person = default_sales_person(spark)
     df_default_products = default_products(spark)
 
 def main():

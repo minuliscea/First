@@ -1,0 +1,32 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: amenity_id
+    type: long
+    nullable: false
+    metadata:
+      description: Unique identifier for each amenity.
+      mappings: []
+      tags: []
+  - name: name
+    type: string
+    nullable: true
+    metadata:
+      description: Name of the amenity as shown to users.
+      mappings: []
+      tags: []
+  - name: category
+    type: string
+    nullable: true
+    metadata:
+      description: Type or group the amenity belongs to.
+      mappings: []
+      tags: []
+  - name: icon
+    type: string
+    nullable: true
+    metadata:
+      description: Visual symbol representing the amenity.
+      mappings: []
+      tags: []

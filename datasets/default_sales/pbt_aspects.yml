@@ -13,7 +13,7 @@ schema:
     type: string
     nullable: true
     metadata:
-      description: Region or location where the sale was made.
+      description: Region or location where the sale took place.
       mappings: []
       tags: []
   - name: Product
@@ -27,7 +27,7 @@ schema:
     type: date
     nullable: true
     metadata:
-      description: Date when the sale occurred.
+      description: Date when the sale was made.
       mappings: []
       tags: []
   - name: Amount
@@ -41,6 +41,6 @@ schema:
     type: long
     nullable: true
     metadata:
-      description: Total number of boxes sold for the product on a given date.
+      description: Total number of boxes sold for the product.
       mappings: []
       tags: []

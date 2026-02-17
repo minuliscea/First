@@ -7,4 +7,4 @@ from sales.config.ConfigStore import *
 from sales.functions import *
 
 def default_sales(spark: SparkSession) -> DataFrame:
-    return spark.read.table("`workspace`.`default`.`sales`")
+    return spark.read.table("`workspace`.`schema1`.`sales`")

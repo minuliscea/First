@@ -17,132 +17,6 @@
     "id" : "1",
     "uri" : "pipelines/sales",
     "sourceSuggestions" : [ {
-      "sourceLabel" : "default_geo_1",
-      "sourceDatasetId" : "datasets/default_geo",
-      "canJoinWith" : [ {
-        "processLabel" : "default_sales",
-        "processId" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
-        "joinColumns" : [ "Geography" ],
-        "isRecommended" : true,
-        "properties" : {
-          "columnsSelector" : [ "Geography" ],
-          "conditions" : [ {
-            "alias" : "default_geo_1",
-            "expression" : "(default_sales.Geography = default_geo_1.Geo)",
-            "joinType" : "inner"
-          } ],
-          "expressions" : [ {
-            "alias" : "Region",
-            "expression" : "default_geo_1.Region"
-          }, {
-            "alias" : "Boxes",
-            "expression" : "default_sales.Boxes"
-          }, {
-            "alias" : "Product",
-            "expression" : "default_sales.Product"
-          }, {
-            "alias" : "Geography",
-            "expression" : "default_sales.Geography"
-          }, {
-            "alias" : "Sales Person",
-            "expression" : "default_sales.`Sales Person`"
-          }, {
-            "alias" : "Amount",
-            "expression" : "default_sales.Amount"
-          }, {
-            "alias" : "Date",
-            "expression" : "default_sales.Date"
-          } ],
-          "headAlias" : "datasets/default_geo"
-        }
-      } ]
-    }, {
-      "sourceLabel" : "default_products_1",
-      "sourceDatasetId" : "datasets/default_products",
-      "canJoinWith" : [ {
-        "processLabel" : "default_sales",
-        "processId" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
-        "joinColumns" : [ "Product" ],
-        "isRecommended" : true,
-        "properties" : {
-          "columnsSelector" : [ "Product" ],
-          "conditions" : [ {
-            "alias" : "default_products_1",
-            "expression" : "(default_sales.Product = default_products_1.Product)",
-            "joinType" : "inner"
-          } ],
-          "expressions" : [ {
-            "alias" : "Category",
-            "expression" : "default_products_1.Category"
-          }, {
-            "alias" : "Cost per box",
-            "expression" : "default_products_1.`Cost per box`"
-          }, {
-            "alias" : "Boxes",
-            "expression" : "default_sales.Boxes"
-          }, {
-            "alias" : "Product",
-            "expression" : "default_sales.Product"
-          }, {
-            "alias" : "Geography",
-            "expression" : "default_sales.Geography"
-          }, {
-            "alias" : "Sales Person",
-            "expression" : "default_sales.`Sales Person`"
-          }, {
-            "alias" : "Amount",
-            "expression" : "default_sales.Amount"
-          }, {
-            "alias" : "Date",
-            "expression" : "default_sales.Date"
-          } ],
-          "headAlias" : "datasets/default_products"
-        }
-      } ]
-    }, {
-      "sourceLabel" : "default_sales_person_1",
-      "sourceDatasetId" : "datasets/default_sales_person",
-      "canJoinWith" : [ {
-        "processLabel" : "default_sales",
-        "processId" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
-        "joinColumns" : [ "Sales Person" ],
-        "isRecommended" : true,
-        "properties" : {
-          "columnsSelector" : [ "Sales Person" ],
-          "conditions" : [ {
-            "alias" : "default_sales_person_1",
-            "expression" : "(default_sales.`Sales Person` = default_sales_person_1.`Sales person`)",
-            "joinType" : "inner"
-          } ],
-          "expressions" : [ {
-            "alias" : "Team",
-            "expression" : "default_sales_person_1.Team"
-          }, {
-            "alias" : "Picture",
-            "expression" : "default_sales_person_1.Picture"
-          }, {
-            "alias" : "Boxes",
-            "expression" : "default_sales.Boxes"
-          }, {
-            "alias" : "Product",
-            "expression" : "default_sales.Product"
-          }, {
-            "alias" : "Geography",
-            "expression" : "default_sales.Geography"
-          }, {
-            "alias" : "Sales Person",
-            "expression" : "default_sales.`Sales Person`"
-          }, {
-            "alias" : "Amount",
-            "expression" : "default_sales.Amount"
-          }, {
-            "alias" : "Date",
-            "expression" : "default_sales.Date"
-          } ],
-          "headAlias" : "datasets/default_sales_person"
-        }
-      } ]
-    }, {
       "sourceLabel" : "default_sales_1",
       "sourceDatasetId" : "datasets/default_sales",
       "canJoinWith" : [ {
@@ -185,6 +59,45 @@
           "headAlias" : "datasets/default_sales"
         }
       }, {
+        "processLabel" : "default_sales_person",
+        "processId" : "Ql0ujf600lyfZpbcYIPni$$1A8t6hKMgEmqblTIfdxCc",
+        "joinColumns" : [ "Sales person" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Sales person" ],
+          "conditions" : [ {
+            "alias" : "default_sales_1",
+            "expression" : "(default_sales_person.`Sales person` = default_sales_1.`Sales Person`)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "Geography",
+            "expression" : "default_sales_1.Geography"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_sales_1.Product"
+          }, {
+            "alias" : "Date",
+            "expression" : "default_sales_1.Date"
+          }, {
+            "alias" : "Amount",
+            "expression" : "default_sales_1.Amount"
+          }, {
+            "alias" : "Boxes",
+            "expression" : "default_sales_1.Boxes"
+          }, {
+            "alias" : "Sales person",
+            "expression" : "default_sales_person.`Sales person`"
+          }, {
+            "alias" : "Team",
+            "expression" : "default_sales_person.Team"
+          }, {
+            "alias" : "Picture",
+            "expression" : "default_sales_person.Picture"
+          } ],
+          "headAlias" : "datasets/default_sales"
+        }
+      }, {
         "processLabel" : "default_geo",
         "processId" : "IT2YYE1--bysEZIDOYJS4$$Xpg13A9SVD3ucBXP4Yh39",
         "joinColumns" : [ "Geo" ],
@@ -219,6 +132,43 @@
             "expression" : "default_geo.Region"
           } ],
           "headAlias" : "datasets/default_sales"
+        }
+      } ]
+    }, {
+      "sourceLabel" : "wanderbricks_amenities",
+      "sourceDatasetId" : "datasets/wanderbricks_amenities",
+      "canJoinWith" : [ {
+        "processLabel" : "default_products",
+        "processId" : "k_ARxaY5hO_QHSMRLctKI$$P1JFDB9ygwj24OyAmzCND",
+        "joinColumns" : [ "Category" ],
+        "isRecommended" : true,
+        "properties" : {
+          "columnsSelector" : [ "Category" ],
+          "conditions" : [ {
+            "alias" : "wanderbricks_amenities",
+            "expression" : "(default_products.Category = wanderbricks_amenities.category)",
+            "joinType" : "inner"
+          } ],
+          "expressions" : [ {
+            "alias" : "amenity_id",
+            "expression" : "wanderbricks_amenities.amenity_id"
+          }, {
+            "alias" : "name",
+            "expression" : "wanderbricks_amenities.name"
+          }, {
+            "alias" : "icon",
+            "expression" : "wanderbricks_amenities.icon"
+          }, {
+            "alias" : "Product",
+            "expression" : "default_products.Product"
+          }, {
+            "alias" : "Category",
+            "expression" : "default_products.Category"
+          }, {
+            "alias" : "Cost per box",
+            "expression" : "default_products.`Cost per box`"
+          } ],
+          "headAlias" : "datasets/wanderbricks_amenities"
         }
       } ]
     } ],
@@ -293,12 +243,6 @@
     "configurationVersion" : "v2"
   },
   "connections" : [ {
-    "id" : "wr48500LqftNKHyaNN6jZ",
-    "source" : "Ql0ujf600lyfZpbcYIPni$$1A8t6hKMgEmqblTIfdxCc",
-    "sourcePort" : "D1EDwf_uBav6s3hj7LqXf$$rUSQShjb708glU0-aA5p0",
-    "target" : "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB",
-    "targetPort" : "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6"
-  }, {
     "id" : "dBBLReK350g5o1qQUnzsT$$gDVRxVhyleMTgYXrxSAYU",
     "source" : "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB",
     "sourcePort" : "FTQOMhMpwkG8zVo1DHnEG$$odvXIVwNBNzjZNID_UN21",
@@ -316,6 +260,12 @@
     "sourcePort" : "ZP95NHQMDYhQ-SRTbLHBj$$TKUkxK18cUZSLRCEKvC1k",
     "target" : "PZpPS2eB3jRMUsIeNG-Sy$$78-MlE7Z0U_R55LEWpHpD",
     "targetPort" : "LrxH6MUUNCSBg1VL7FmeY$$RKX0SQBIb67-4uvik699v"
+  }, {
+    "id" : "uXuR5bK5ex1YqDxF8kEwO",
+    "source" : "pJU7rtq6qam_0KuNxWTC1$$B0wE-yiNVdKjBBtdLQoWj",
+    "sourcePort" : "mLZdBvcG970CYVgPVU4Ad$$0swEARodPLBLF3vn6Etmd",
+    "target" : "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB",
+    "targetPort" : "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6"
   } ],
   "processes" : {
     "t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB" : {
@@ -324,12 +274,14 @@
       "metadata" : {
         "label" : "cleanup",
         "slug" : "cleanup",
-        "x" : -840,
+        "x" : -880,
         "y" : -600,
         "phase" : 0,
         "cache" : false,
         "detailedStats" : false,
         "isImported" : false,
+        "comment" : "No business impact as no operations are performed.",
+        "autoUpdateComment" : true,
         "dataPreview" : false,
         "showRecordsCount" : false
       },
@@ -340,29 +292,56 @@
           "schema" : {
             "type" : "struct",
             "fields" : [ {
-              "name" : "Sales person",
+              "name" : "Sales Person",
               "type" : "string",
               "nullable" : true,
               "metadata" : {
-                "description" : "Name of the sales representative responsible for sales activities.",
+                "description" : "Name of the individual responsible for the sale.",
                 "mappings" : [ ],
                 "tags" : [ ]
               }
             }, {
-              "name" : "Team",
+              "name" : "Geography",
               "type" : "string",
               "nullable" : true,
               "metadata" : {
-                "description" : "Name of the team to which the sales representative belongs.",
+                "description" : "Region or location where the sale took place.",
                 "mappings" : [ ],
                 "tags" : [ ]
               }
             }, {
-              "name" : "Picture",
+              "name" : "Product",
               "type" : "string",
               "nullable" : true,
               "metadata" : {
-                "description" : "Profile image or photo of the sales representative.",
+                "description" : "Name of the product sold.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Date when the sale was made.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Amount",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total revenue generated from the sale.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Boxes",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total number of boxes sold for the product.",
                 "mappings" : [ ],
                 "tags" : [ ]
               }
@@ -380,10 +359,52 @@
       },
       "properties" : {
         "importLanguage" : "${$.workflow.metainfo.frontEndLanguage}",
-        "expressions" : [ ],
+        "expressions" : [ {
+          "target" : "Sales Person",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "`Sales Person`"
+          },
+          "description" : ""
+        }, {
+          "target" : "Geography",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "Geography"
+          },
+          "description" : ""
+        }, {
+          "target" : "Product",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "Product"
+          },
+          "description" : ""
+        }, {
+          "target" : "Date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "Date"
+          },
+          "description" : ""
+        }, {
+          "target" : "Amount",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "cast(coalesce(Amount, 0) as decimal(12,2))\nExpression target: Amount\n"
+          },
+          "description" : ""
+        }, {
+          "target" : "Boxes",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "Boxes"
+          },
+          "description" : ""
+        } ],
         "importString" : "",
         "activeTab" : "expressions",
-        "columnsSelector" : [ ]
+        "columnsSelector" : [ "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6##Sales Person", "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6##Product", "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6##Geography", "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6##Boxes", "lJFws6tQCZ9vlMArs8yeD$$rX13x6WyfX73l4tohtDI6##Date" ]
       },
       "componentInfo" : {
         "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Reformat",
@@ -423,12 +444,14 @@
       "metadata" : {
         "label" : "default_sales",
         "slug" : "default_sales",
-        "x" : -1040,
-        "y" : -400,
+        "x" : -1080,
+        "y" : -600,
         "phase" : 0,
         "cache" : false,
         "detailedStats" : false,
-        "isImported" : false
+        "isImported" : false,
+        "comment" : "Retrieves sales data for business analysis and reporting.",
+        "autoUpdateComment" : true
       },
       "ports" : {
         "inputs" : [ ],
@@ -518,6 +541,7 @@
         "cache" : false,
         "detailedStats" : false,
         "isImported" : false,
+        "comment" : "No business impact as the function does not perform any operations.",
         "autoUpdateComment" : true,
         "dataPreview" : false,
         "showRecordsCount" : false
@@ -525,39 +549,7 @@
       "ports" : {
         "inputs" : [ {
           "id" : "BQm4aQy4ZrVYcQ4y5mk_R$$ZcuReNMIcosfeWopldm6V",
-          "slug" : "in0",
-          "schema" : {
-            "type" : "struct",
-            "fields" : [ {
-              "name" : "Sales person",
-              "type" : "string",
-              "nullable" : true,
-              "metadata" : {
-                "description" : "Name of the sales representative responsible for sales activities.",
-                "mappings" : [ ],
-                "tags" : [ ]
-              }
-            }, {
-              "name" : "Team",
-              "type" : "string",
-              "nullable" : true,
-              "metadata" : {
-                "description" : "Name of the team to which the sales representative belongs.",
-                "mappings" : [ ],
-                "tags" : [ ]
-              }
-            }, {
-              "name" : "Picture",
-              "type" : "string",
-              "nullable" : true,
-              "metadata" : {
-                "description" : "Profile image or photo of the sales representative.",
-                "mappings" : [ ],
-                "tags" : [ ]
-              }
-            } ]
-          },
-          "isStreaming" : false
+          "slug" : "in0"
         } ],
         "outputs" : [ {
           "id" : "HxZ31aGit-KVazFlfqXTV$$Bz6jL2Ar1Xgo03j9an02J",
@@ -586,7 +578,15 @@
         "importString" : "",
         "activeTab" : "aggregate",
         "columnsSelector" : [ ],
-        "groupBy" : [ ]
+        "groupBy" : [ {
+          "target" : "",
+          "expression" : {
+            "format" : "sql",
+            "expression" : ""
+          },
+          "description" : "",
+          "_row_id" : "VP2OVHlWzu"
+        } ]
       },
       "componentInfo" : {
         "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Aggregate",
@@ -599,8 +599,8 @@
       "metadata" : {
         "label" : "default_sales_person",
         "slug" : "default_sales_person",
-        "x" : -1040,
-        "y" : -600,
+        "x" : -1080,
+        "y" : -420,
         "phase" : 0,
         "cache" : false,
         "detailedStats" : false,
@@ -656,7 +656,7 @@
     "autoUpdateOnRun" : false
   },
   "diagnostics" : [ {
-    "property" : "$.workflow.processes.TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa",
+    "property" : "$.workflow.processes.t53Yvjt8mvhm1p6Floi25$$IOnQARH7YnVMcl6mjdEBB.properties.expressions[4].expression.expression",
     "range" : {
       "start" : {
         "line" : 0,
@@ -668,7 +668,43 @@
       }
     },
     "severity" : 1,
-    "message" : "Error occurred while doing Schema Analysis: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `Amount` cannot be resolved. Did you mean one of the following? [`Team`, `Picture`, `Sales person`].;\n'Aggregate [sum('Amount) AS TotalAmount#1520]\n+- LogicalRDD [Sales person#1513, Team#1514, Picture#1515], false\n",
+    "message" : "cast(coalesce(Amount, 0) as decimal(12,2))\nExpression target: Amount\n is not a valid spark-sql expression. Error: \n[PARSE_SYNTAX_ERROR] Syntax error at or near 'target'.(line 3, pos 11)\n\n== SQL ==\n(\ncast(coalesce(Amount, 0) as decimal(12,2))\nExpression target: Amount\n-----------^^^\n\n)\n",
+    "tags" : [ ],
+    "relatedInformation" : [ ],
+    "diagnosticFix" : {
+      "fixType" : "CopilotDiagnosticFix",
+      "copilotFixType" : "expression"
+    }
+  }, {
+    "property" : "$.workflow.processes.TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "One of the upstream gems is broken. Please, fix it first.",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.TGdIUSh9NPYfl0phdINNH$$H5KB1SukJhmNawwLFBpsa.properties.groupBy[0].expression.expression",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "Expression cannot be empty. [GroupBy]",
     "tags" : [ ],
     "relatedInformation" : [ ]
   }, {

@@ -1,0 +1,47 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: account_id
+    type: string
+    nullable: true
+    metadata:
+      description: Unique identifier for the account that owns the workspace.
+      mappings: []
+      tags: []
+  - name: workspace_id
+    type: string
+    nullable: true
+    metadata:
+      description: Unique identifier for the workspace.
+      mappings: []
+      tags: []
+  - name: workspace_name
+    type: string
+    nullable: true
+    metadata:
+      description: Name given to the workspace for identification.
+      mappings: []
+      tags: []
+  - name: workspace_url
+    type: string
+    nullable: true
+    metadata:
+      description: Web address used to access the workspace.
+      mappings: []
+      tags: []
+  - name: create_time
+    type: timestamp
+    nullable: true
+    metadata:
+      description: Timestamp indicating when the workspace was created.
+      mappings: []
+      tags: []
+  - name: status
+    type: string
+    nullable: true
+    metadata:
+      description: Current state of the workspace, indicating if it is active, inactive,
+        or in another condition.
+      mappings: []
+      tags: []

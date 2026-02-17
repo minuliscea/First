@@ -7,4 +7,4 @@ from sales.config.ConfigStore import *
 from sales.functions import *
 
 def cleanup(spark: SparkSession, in0: DataFrame) -> DataFrame:
-    return in0
+    pass
