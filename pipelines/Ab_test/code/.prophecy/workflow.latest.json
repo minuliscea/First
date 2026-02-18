@@ -1,0 +1,387 @@
+{
+  "metainfo" : {
+    "migrationVersions" : {
+      "gemBuilderVersion" : "v1",
+      "unitTestNullDataMigrated" : true
+    },
+    "functions" : { },
+    "codeGenConfiguration" : {
+      "editableConfig" : true,
+      "plibVersion" : {
+        "mavenVersion" : "9.0.0",
+        "pyPiVersion" : "2.1.10"
+      },
+      "sparkConfigJinjaEnabled" : true,
+      "workflowMode" : "batch"
+    },
+    "id" : "1",
+    "uri" : "pipelines/Ab_test",
+    "sourceSuggestions" : [ ],
+    "pipelineSettingsInfo" : {
+      "applicationName" : "Ab_test",
+      "hasApplication" : true,
+      "isFunctionsPackageDirDefined" : true,
+      "isNullValuesInUnitTestsEnabled" : true,
+      "sparkConfigOptions" : {
+        "disableSparkCreationTimeConfigGeneration" : true
+      }
+    },
+    "language" : "python",
+    "fabricId" : "36708",
+    "frontEndLanguage" : "sql",
+    "mode" : "batch",
+    "udfs" : {
+      "language" : "python",
+      "udfs" : [ ],
+      "functionPackageName" : "minulisceagmailcomteam.project1.functions",
+      "sharedFunctionPackageNames" : [ "prophecy.spark_basic.functions", "prophecy.warehouse.functions" ]
+    },
+    "udafs" : {
+      "language" : "python",
+      "code" : ""
+    },
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "oldCommon" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "fabrics" : { },
+      "instances" : { },
+      "selected" : "default",
+      "nonEditable" : [ ],
+      "isSubscribedPipelineWithPipelineConfigs" : false
+    },
+    "sparkConf" : [ {
+      "name" : "spark.default.parallelism",
+      "value" : "4"
+    }, {
+      "name" : "spark.sql.legacy.allowUntypedScalaUDF",
+      "value" : "true"
+    } ],
+    "hadoopConf" : [ ],
+    "codeMode" : "sparse",
+    "buildSystem" : "maven",
+    "externalDependencies" : [ ],
+    "dependentProjectExternalDependencies" : [ {
+      "projectUID" : "12654",
+      "projectName" : "ProphecySparkBasicsPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12655",
+      "projectName" : "ProphecyWarehousePython",
+      "externalDependencies" : [ ]
+    } ],
+    "isImported" : false,
+    "interimMode" : "Full",
+    "interimModeEnabled" : true,
+    "visualCodeInterimMode" : "Disabled",
+    "recordsLimit" : {
+      "enabled" : false,
+      "value" : 1000
+    },
+    "topLevelPackage" : "ab_test",
+    "configTopLevelPackage" : "ab_test",
+    "configurationVersion" : "v2"
+  },
+  "connections" : [ {
+    "id" : "AVEmCDIrCRXb-d_QKlDMD$$z2paEcEeuzBP0wCCaJN2D",
+    "source" : "8OMPVyWMY7P03Wvr-vVAf$$BwP_bZPqu0GpkJoqcZSTW",
+    "sourcePort" : "1j6yzm5xVO6oYQ_5MeqB3$$E_WYVqbtimqKLZuRjJs5I",
+    "target" : "Z8qIIrqPZnWDiPyM_2aVr$$wUxMjDTkWetqgU0ROMeWz",
+    "targetPort" : "L60JeSN1qwVPpm1kFOa9J$$D5uQLW1RWS6JK9fkgApUb"
+  }, {
+    "id" : "K46yIeD3MogIwtuVWc3dM",
+    "source" : "Z34qufN_ho0FGiHaWrmHq$$EBdiAl4k3lBz0eYZe6bJW",
+    "sourcePort" : "qbX7owO6c-44ZuUTSRAX7$$t0mj3APpBIhvCB4mBXzxQ",
+    "target" : "Z8qIIrqPZnWDiPyM_2aVr$$wUxMjDTkWetqgU0ROMeWz",
+    "targetPort" : "K5wb4btRfL6T5JDjkf4_v$$cMqpKlW5dIXR1v1hBOWx2"
+  } ],
+  "processes" : {
+    "8OMPVyWMY7P03Wvr-vVAf$$BwP_bZPqu0GpkJoqcZSTW" : {
+      "id" : "8OMPVyWMY7P03Wvr-vVAf$$BwP_bZPqu0GpkJoqcZSTW",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "default_products",
+        "slug" : "default_products",
+        "x" : -460,
+        "y" : -300,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Loads product information from an Excel file, ensuring the data is ready for business analysis and reporting.",
+        "autoUpdateComment" : true
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "1j6yzm5xVO6oYQ_5MeqB3$$E_WYVqbtimqKLZuRjJs5I",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/default_products"
+      }
+    },
+    "vwwGP9PYVj2caWITsf53q$$Aqms355uv96mQt6d7fwH8" : {
+      "id" : "vwwGP9PYVj2caWITsf53q$$Aqms355uv96mQt6d7fwH8",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "Ab_test",
+        "slug" : "Ab_test",
+        "x" : -240,
+        "y" : 60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "UkKj-42t5C8pRJFPRGogN$$JYN8jJz4mXe4cSZNCDAv_",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/Ab_test"
+      }
+    },
+    "Z34qufN_ho0FGiHaWrmHq$$EBdiAl4k3lBz0eYZe6bJW" : {
+      "id" : "Z34qufN_ho0FGiHaWrmHq$$EBdiAl4k3lBz0eYZe6bJW",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "default_sales",
+        "slug" : "default_sales",
+        "x" : -460,
+        "y" : -140,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Retrieves sales data for business analysis and reporting.",
+        "autoUpdateComment" : true
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "qbX7owO6c-44ZuUTSRAX7$$t0mj3APpBIhvCB4mBXzxQ",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/default_sales"
+      }
+    },
+    "Z8qIIrqPZnWDiPyM_2aVr$$wUxMjDTkWetqgU0ROMeWz" : {
+      "id" : "Z8qIIrqPZnWDiPyM_2aVr$$wUxMjDTkWetqgU0ROMeWz",
+      "component" : "Join",
+      "metadata" : {
+        "label" : "join_dataframes",
+        "slug" : "join_dataframes",
+        "x" : -240,
+        "y" : -240,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "No business impact as the code does not perform any operations.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "K5wb4btRfL6T5JDjkf4_v$$cMqpKlW5dIXR1v1hBOWx2",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "Sales Person",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the individual responsible for the sale.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Geography",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Region or location where the sale took place.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Product",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Name of the product sold.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Date when the sale was made.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Amount",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total revenue generated from the sale.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Boxes",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total number of boxes sold for the product.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "L60JeSN1qwVPpm1kFOa9J$$D5uQLW1RWS6JK9fkgApUb",
+          "slug" : "in1"
+        } ],
+        "outputs" : [ {
+          "id" : "LBAbCiIcYzIQX-fLQEvPA$$y8XhyJVujwXJFwhsUIq-d",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "conditions" : [ {
+          "alias" : "in1",
+          "expression" : {
+            "format" : "sql",
+            "expression" : ""
+          },
+          "joinType" : "inner"
+        } ],
+        "expressions" : [ ],
+        "hints" : [ {
+          "id" : "K5wb4btRfL6T5JDjkf4_v$$cMqpKlW5dIXR1v1hBOWx2",
+          "alias" : "in0",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "L60JeSN1qwVPpm1kFOa9J$$D5uQLW1RWS6JK9fkgApUb",
+          "alias" : "in1",
+          "hintType" : "none",
+          "propagateColumns" : false
+        } ],
+        "allIn1" : null,
+        "activeTab" : "advanced",
+        "columnsSelector" : [ ],
+        "allIn0" : null,
+        "whereClause" : null,
+        "headAlias" : "in0"
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.55&projectSubscriptionProjectId=12654&path=gems/Join",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ ],
+    "outputs" : [ ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  },
+  "diagnostics" : [ {
+    "property" : "$.workflow.processes.8OMPVyWMY7P03Wvr-vVAf$$BwP_bZPqu0GpkJoqcZSTW.properties.dataset.schema",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "Missing Schema. Please infer schema or provide it manually.",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.vwwGP9PYVj2caWITsf53q$$Aqms355uv96mQt6d7fwH8.properties.dataset.schema",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "Missing Schema. Please infer schema or provide it manually.",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.Z8qIIrqPZnWDiPyM_2aVr$$wUxMjDTkWetqgU0ROMeWz",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "One of the upstream gems is broken. Please, fix it first.",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  }, {
+    "property" : "$.workflow.processes.Z8qIIrqPZnWDiPyM_2aVr$$wUxMjDTkWetqgU0ROMeWz.properties.conditions[0].expression.expression",
+    "range" : {
+      "start" : {
+        "line" : 0,
+        "character" : 0
+      },
+      "end" : {
+        "line" : 0,
+        "character" : 0
+      }
+    },
+    "severity" : 2,
+    "message" : "Expression cannot be empty. [Conditions]",
+    "tags" : [ ],
+    "relatedInformation" : [ ]
+  } ]
+}
